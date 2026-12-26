@@ -208,7 +208,7 @@ jobs:
   cancel_when_no_build:
     needs: check_status
     name: Cancel run when there is nothing to build
-    runs-on: ubuntu-26.04
+    runs-on: macos-15
     permissions:
       actions: write
     if: |
